@@ -19,7 +19,7 @@ The official KDFNet repository was reviewed as a candidate, but its checked-in `
 
 ## Protocol
 
-The historical SARAF/segment comparison and seeds.csv archive three seeds. The paper comparison uses only seed 0 for all four models.
+The historical SARAF/segment comparison and seeds.csv archive three seeds. The paper comparison uses only seed 0 for all four models. The completed report contains 28/28 dataset/horizon pairs.
 
 The expansion experiment uses seven public multivariate datasets, input length 720, horizons 96/192/336/720, chronological 70/10/20 partitions and seed 0. Statistics are fitted on observed training values only. Missing labels are masked from loss and metrics, and windows require at least 80% observed elements in both history and target ranges. Model selection uses validation MSE; the test windows are scored only after locking the selected checkpoint hash.
 
@@ -44,6 +44,8 @@ The ZIP-to-CSV preparation logic is in `benchmark/prepare.py`; source archives a
 - `docs/comparison.md`: completed SARAF/segment comparison across 84 runs.
 - `docs/seeds.csv`: per-seed SARAF/segment records.
 - `docs/paper_baselines.md`: baseline source, commit, settings and result status.
-- `docs/paper_seed0.md`: seed-0 comparison table against SARAF, VPNet and MixLinear.
+- `docs/paper_seed0.md`: full seed-0 report with every dataset/horizon pair, grouped improvements and mechanism analysis.
+- `docs/paper_seed0_runs.csv`: machine-readable per-pair metrics, raw-target scores, selected MixLinear filter and checkpoint hashes.
+- `docs/paper_seed0.sha256`: SHA-256 manifest for each 2026 baseline test record, lock file and selected checkpoint.
 
 Raw datasets and model checkpoints are excluded. Dataset source notes, run manifests and result hashes are provided separately. This repository does not include the upstream model implementations or raw data. No license is granted for this repository at present; contact the authors before redistributing the package.
