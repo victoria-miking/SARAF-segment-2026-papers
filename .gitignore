@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+.external/
+external/
+data/
+raw/
+runs/
+paper_runs/
+checkpoints/
+*.pt
+*.pth
