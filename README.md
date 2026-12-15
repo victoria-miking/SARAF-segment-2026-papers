@@ -33,7 +33,7 @@ The ZIP-to-CSV preparation logic is in `benchmark/prepare.py`; source archives a
 
 ## Current paper results
 
-`docs/paper_seed0.md` is the seed-0 test report, updated as the queue completes; its heading gives the number of completed dataset/horizon combinations out of 28. The older `docs/comparison.md` and `docs/seeds.csv` contain the completed three-seed SARAF/segment results.
+`docs/paper_seed0.md` is the completed seed-0 test report with all 28 dataset/horizon combinations. `docs/paper_seed0_runs.csv` gives the detailed machine-readable results. The older `docs/comparison.md` and `docs/seeds.csv` contain the completed three-seed SARAF/segment results.
 
 ## Files
 
