@@ -1,0 +1,30 @@
+{
+  "seoul": [
+    "Rented Bike Count",
+    "h"
+  ],
+  "capital": [
+    "cnt",
+    "h"
+  ],
+  "italy": [
+    "CO(GT)",
+    "h"
+  ],
+  "steel": [
+    "Usage_kWh",
+    "15min"
+  ],
+  "tetouan": [
+    "Zone 1 Power Consumption",
+    "10min"
+  ],
+  "prsa12": [
+    "Aotizhongxin",
+    "h"
+  ],
+  "household": [
+    "Global_active_power",
+    "h"
+  ]
+}
