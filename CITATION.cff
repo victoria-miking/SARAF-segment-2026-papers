@@ -1,0 +1,5 @@
+cff-version: 1.2.0
+title: SARAF Segment and 2026 Forecasting Baselines
+type: software
+message: >-
+  If you use this package, cite the SARAF and relevant baseline papers listed in docs/paper_baselines.md.
